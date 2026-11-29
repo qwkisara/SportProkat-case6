@@ -15,7 +15,7 @@ SportProkat-case6/
 ├── .editorconfig                         – настройки форматирования кода
 ├── .gitignore                            – список файлов, исключённых из Git
 ├── README.md                             – описание проекта и инструкция запуска
-├── SportProkat.sln                       – открывает проект в Visual Studio
+├── SportProkat.sln                       – открывает проект
 ├── SportProkat.slnx                      – решение Visual Studio в формате SLNX
 ├── .github/
 │   └── workflows/
