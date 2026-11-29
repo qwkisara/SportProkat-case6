@@ -10,6 +10,72 @@
 
 ## Что находится в проекте
 
+```text
+SportProkat-case6/
+├── .editorconfig
+├── .gitignore
+├── README.md
+├── SportProkat.sln
+├── SportProkat.slnx
+├── .github/
+│   └── workflows/
+│       └── ci.yml
+├── Checks/
+│   ├── Checks.csproj
+│   └── Program.cs
+├── Database/
+│   └── Dump20261129.sql
+└── SportProkat/
+    ├── AppContainer.cs
+    ├── Form1.cs
+    ├── Form1.Designer.cs
+    ├── Form1.resx
+    ├── Program.cs
+    ├── RentalNotesForm.cs
+    ├── RentalNotesForm.Designer.cs
+    ├── RentalNotesForm.resx
+    ├── SportProkat.csproj
+    ├── Data/
+    │   ├── Database.cs
+    │   └── Repository.cs
+    ├── Models/
+    │   ├── AppSettings.cs
+    │   └── UserSession.cs
+    ├── Properties/
+    │   ├── Resources.Designer.cs
+    │   └── Resources.resx
+    ├── Services/
+    │   ├── AccountService.cs
+    │   ├── AuthService.cs
+    │   ├── ExportService.cs
+    │   ├── Passwords.cs
+    │   ├── PrintService.cs
+    │   ├── RentalService.cs
+    │   └── SimpleCipher.cs
+    └── Views/
+        ├── AdminScreen.cs
+        ├── AdminScreen.Designer.cs
+        ├── AdminScreen.resx
+        ├── BookingScreen.cs
+        ├── BookingScreen.resx
+        ├── CatalogScreen.cs
+        ├── CatalogScreen.resx
+        ├── EntryDialog.cs
+        ├── EntryDialog.resx
+        ├── LoginScreen.cs
+        ├── LoginScreen.resx
+        ├── RecordsScreen.cs
+        ├── RecordsScreen.resx
+        ├── RegisterScreen.cs
+        ├── RegisterScreen.resx
+        ├── SettingsScreen.cs
+        ├── SettingsScreen.resx
+        ├── UiScreen.cs
+        ├── UiScreen.resx
+        ├── UsersScreen.cs
+        └── UsersScreen.resx
+```
+
 | Файл или папка | Для чего нужен |
 | --- | --- |
 | [SportProkat.sln](SportProkat.sln) | Решение Visual Studio. Объединяет приложение и проект с автотестами. Этот файл используется при сборке в GitHub Actions. |
