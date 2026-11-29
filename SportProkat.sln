@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SportProkat", "SportProkat\SportProkat.csproj", "{59D24B4B-4324-4C5A-AA0E-9A2D87A01265}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Checks", "Checks\Checks.csproj", "{519D2E69-5D24-4CF5-9CC3-A0822E0CC70D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{59D24B4B-4324-4C5A-AA0E-9A2D87A01265}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{59D24B4B-4324-4C5A-AA0E-9A2D87A01265}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{59D24B4B-4324-4C5A-AA0E-9A2D87A01265}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{59D24B4B-4324-4C5A-AA0E-9A2D87A01265}.Release|Any CPU.Build.0 = Release|Any CPU
+		{519D2E69-5D24-4CF5-9CC3-A0822E0CC70D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{519D2E69-5D24-4CF5-9CC3-A0822E0CC70D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{519D2E69-5D24-4CF5-9CC3-A0822E0CC70D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{519D2E69-5D24-4CF5-9CC3-A0822E0CC70D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

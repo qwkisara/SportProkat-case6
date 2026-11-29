@@ -1,0 +1,10 @@
+.vs/
+[Bb]in/
+[Oo]bj/
+Ready/
+TestResults/
+*.user
+*.suo
+settings.json
+[Dd]ump*.sql
+!Database/Dump20261129.sql

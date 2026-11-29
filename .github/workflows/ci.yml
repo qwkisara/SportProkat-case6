@@ -1,0 +1,47 @@
+name: Сборка и автотесты
+run-name: Сборка и проверка проекта
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build-and-test:
+    name: SportProkat / .NET 8
+    runs-on: windows-latest
+    timeout-minutes: 15
+    env:
+      DOTNET_CLI_UI_LANGUAGE: en-US
+    steps:
+      - name: Получить исходный код
+        uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+
+      - name: Установить .NET 8
+        uses: actions/setup-dotnet@v5
+        with:
+          dotnet-version: '8.0.x'
+
+      - name: Восстановить зависимости
+        run: dotnet restore SportProkat.sln
+
+      - name: Собрать приложение и Checks
+        run: dotnet build SportProkat.sln --configuration Release --no-restore
+
+      - name: Выполнить автотесты
+        run: dotnet run --project Checks/Checks.csproj --configuration Release --no-build
+
+      - name: Подготовить сборку для Windows
+        run: dotnet publish SportProkat/SportProkat.csproj --configuration Release --no-build --output "${{ runner.temp }}/SportProkat"
+
+      - name: Сохранить сборку
+        uses: actions/upload-artifact@v6
+        with:
+          name: SportProkat-Windows
+          path: ${{ runner.temp }}/SportProkat
+          if-no-files-found: error

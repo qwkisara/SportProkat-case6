@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="MySql.Data" Version="26.10.0" />
+    <Compile Include="../SportProkat/Models/*.cs" Link="Models/%(Filename)%(Extension)" />
+    <Compile Include="../SportProkat/Data/*.cs" Link="Data/%(Filename)%(Extension)" />
+    <Compile Include="../SportProkat/Services/SimpleCipher.cs" Link="Services/SimpleCipher.cs" />
+    <Compile Include="../SportProkat/Services/Passwords.cs" Link="Services/Passwords.cs" />
+    <Compile Include="../SportProkat/Services/AuthService.cs" Link="Services/AuthService.cs" />
+    <Compile Include="../SportProkat/Services/RentalService.cs" Link="Services/RentalService.cs" />
+    <Compile Include="../SportProkat/Services/AccountService.cs" Link="Services/AccountService.cs" />
+  </ItemGroup>
+</Project>
