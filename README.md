@@ -12,49 +12,49 @@
 
 ```text
 SportProkat-case6/
-├── .editorconfig                         – правила для кода
-├── .gitignore                            – что не добавляется в Git
-├── README.md                             – описание проекта
-├── SportProkat.sln                       – решение для Visual Studio
-├── SportProkat.slnx                      – решение в формате SLNX
+├── .editorconfig                         – настройки форматирования кода
+├── .gitignore                            – список файлов, исключённых из Git
+├── README.md                             – описание проекта и инструкция запуска
+├── SportProkat.sln                       – решение Visual Studio с приложением и тестами
+├── SportProkat.slnx                      – решение Visual Studio в формате SLNX
 ├── .github/
 │   └── workflows/
-│       └── ci.yml                        – сборка и тесты на GitHub
+│       └── ci.yml                        – настройки сборки и тестирования в GitHub Actions
 ├── Checks/
-│   ├── Checks.csproj                     – настройки тестов
-│   └── Program.cs                        – запуск тестов
+│   ├── Checks.csproj                     – настройки проекта автотестов
+│   └── Program.cs                        – запуск автотестов и вывод результатов
 ├── Database/
-│   └── Dump20261129.sql                  – копия базы данных
+│   └── Dump20261129.sql                  – дамп БД MySQL
 └── SportProkat/
-    ├── AppContainer.cs                   – создание основных объектов
+    ├── AppContainer.cs                   – создание сервисов и подключение к БД
     ├── Form1.cs                          – код главной формы
-    ├── Form1.Designer.cs                 – вид главной формы
+    ├── Form1.Designer.cs                 – разметка главной формы
     ├── Form1.resx                        – ресурсы главной формы
-    ├── Program.cs                        – запуск приложения
+    ├── Program.cs                        – точка входа в приложение
     ├── RentalNotesForm.cs                – форма заметок по аренде
-    ├── RentalNotesForm.Designer.cs       – вид формы заметок
+    ├── RentalNotesForm.Designer.cs       – разметка формы заметок
     ├── RentalNotesForm.resx              – ресурсы формы заметок
-    ├── SportProkat.csproj                – настройки проекта и пакеты
+    ├── SportProkat.csproj                – настройки сборки и пакеты NuGet
     ├── Data/
-    │   ├── Database.cs                   – подключение к базе
-    │   └── Repository.cs                 – запросы к базе
+    │   ├── Database.cs                   – подключение к MySQL
+    │   └── Repository.cs                 – запросы к БД для работы приложения
     ├── Models/
-    │   ├── AppSettings.cs                – настройки приложения
-    │   └── UserSession.cs                – данные о вошедшем пользователе
+    │   ├── AppSettings.cs                – загрузка и сохранение настроек
+    │   └── UserSession.cs                – данные текущего пользователя
     ├── Properties/
-    │   ├── Resources.Designer.cs         – доступ к ресурсам
+    │   ├── Resources.Designer.cs         – код доступа к общим ресурсам
     │   └── Resources.resx                – общие ресурсы
     ├── Services/
-    │   ├── AccountService.cs             – работа с аккаунтами
+    │   ├── AccountService.cs             – работа с учётными записями
     │   ├── AuthService.cs                – вход и регистрация
     │   ├── ExportService.cs              – выгрузка в Excel
     │   ├── Passwords.cs                  – проверка и хеширование паролей
-    │   ├── PrintService.cs               – печать документов
-    │   ├── RentalService.cs              – работа с арендой
+    │   ├── PrintService.cs               – подготовка документов к печати
+    │   ├── RentalService.cs              – операции с арендой
     │   └── SimpleCipher.cs               – шифрование контактных данных
     └── Views/
         ├── AdminScreen.cs                – экран администратора
-        ├── AdminScreen.Designer.cs       – вид экрана администратора
+        ├── AdminScreen.Designer.cs       – разметка экрана администратора
         ├── AdminScreen.resx              – ресурсы экрана администратора
         ├── BookingScreen.cs              – экран бронирования
         ├── BookingScreen.resx            – ресурсы экрана бронирования
@@ -64,15 +64,15 @@ SportProkat-case6/
         ├── EntryDialog.resx              – ресурсы окна ввода
         ├── LoginScreen.cs                – экран входа
         ├── LoginScreen.resx              – ресурсы экрана входа
-        ├── RecordsScreen.cs              – просмотр записей
+        ├── RecordsScreen.cs              – экран просмотра записей
         ├── RecordsScreen.resx            – ресурсы экрана записей
         ├── RegisterScreen.cs             – экран регистрации
         ├── RegisterScreen.resx           – ресурсы экрана регистрации
         ├── SettingsScreen.cs             – экран настроек
         ├── SettingsScreen.resx           – ресурсы экрана настроек
-        ├── UiScreen.cs                   – общие функции экранов
-        ├── UiScreen.resx                 – общие ресурсы экранов
-        ├── UsersScreen.cs                – список пользователей
+        ├── UiScreen.cs                   – базовый класс для экранов
+        ├── UiScreen.resx                 – ресурсы базового экрана
+        ├── UsersScreen.cs                – экран управления пользователями
         └── UsersScreen.resx              – ресурсы экрана пользователей
 ```
 
